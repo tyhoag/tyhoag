@@ -1,4 +1,11 @@
-## Hi there 👋
+### Howdy Gang 👋
+Ty here.\
+Thanks for stopping by my github!!\
+I'm learning the ropes little by little with projects, apps, games, and all things in between.\
+Feel free to reach out!\
+Linkedin: https://www.linkedin.com/in/tyler-hoagland/ \
+Email: tylerscotthoagland@gmail.com
+
 
 <!--
 **tyhoag/tyhoag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
