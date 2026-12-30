@@ -1,4 +1,4 @@
-### Howdy Gang 👋
+### Hey everyone :) 👋
 Ty here.\
 Thanks for stopping by my github!!\
 I'm learning the ropes little by little with projects, apps, games, and all things in between.\
